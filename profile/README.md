@@ -14,13 +14,10 @@ If you are interested in learning more about our Genomics Aotearoa Bioinformatic
 
 ---
 
-We maintain a mix of public and private GitHub repositories, with private repositories only accessible to members of the GA organisation. If you are part of a GA project team, and need to be added to the GA organisation, please contact [Mik Black](https://github.com/mikblack).  
+We maintain a mix of public and private GitHub repositories, with private repositories only accessible to members of the GA organisation. If you are part of a GA project team, and need to be added to the GA organisation, please contact [Mik Black](https://github.com/mikblack) or [genomics.aotearoa@otago.ac.nz](mailto:genomics.aotearoa@otago.ac.nz) 
 
-If you are a GA team member, and would like some guidance on contributing to our GitHub repositories, please see: 
-
-[GA-GITHUB-README-FIRST](https://github.com/GenomicsAotearoa/GA-GITHUB-README-FIRST)
-
-Note that the above is a private repository, so is only accessible to GA organisation members who are logged into their GitHub accounts.
+GA organisation members can find onboarding and GitHub contribution guidance rendered 
+directly on this page when logged into their GitHub account and are viewing as a 'Member'. 
 
 ## Repositories by topic 
 
