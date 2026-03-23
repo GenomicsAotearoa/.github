@@ -1,4 +1,6 @@
-![](../images/GA-Wide-Colour-600px.jpg)
+<p align="center">
+  <img src="../images/GA-Wide-Colour-600px.jpg">
+</p>
 
 Kia ora. Welcome all, this is the GitHub for Genomics Aotearoa, a collaborative research platform for genomics and bioinformatics. The repositories here relate to our in-progress software development for projects and training workshops.  
 
