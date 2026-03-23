@@ -1,4 +1,4 @@
-![](../images/GA-Wide-Colour-1200px.jpg)
+![](../images/GA-Wide-Colour-600px.jpg)
 
 Kia ora. Welcome all, this is the GitHub for Genomics Aotearoa, a collaborative research platform for genomics and bioinformatics. The repositories here relate to our in-progress software development for projects and training workshops.  
 
